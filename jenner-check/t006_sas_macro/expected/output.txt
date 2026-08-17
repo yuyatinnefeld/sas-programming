@@ -1,0 +1,17 @@
+                                                       input data
+
+  Obs  stu_id  score1
+    1       1      88
+    2       2      91
+    3       3      76
+    4       4      95
+
+                                                   mean for &score_yt
+
+                                                  The MEANS Procedure
+
+ Variable        N     Maximum     Minimum        Mean
+ -----------------------------------------------------
+ score1          5        95.0        76.0        86.4
+ -----------------------------------------------------
+

@@ -1,0 +1,67 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA score_data
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote score_data (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table scoredata0 created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: DATA score_data_ng
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote score_data_ng (5 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA score_data_g
+
+NOTE: Processing inline DATALINES (5 lines)
+
+NOTE: Read 5 rows from DATALINES.
+NOTE: Wrote score_data_g (5 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC SQL 
+
+NOTE: Table inner_sql created.
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: Table inner_sql_where created.
+NOTE: PROC SQL statement used.
+NOTE: PROC PRINT data=score_data_g
+
+NOTE: PROC PRINT completed: 5 observations printed, 3 variables
+NOTE: PROC PRINT data=score_data_ng
+
+NOTE: PROC PRINT completed: 5 observations printed, 5 variables
+NOTE: PROC PRINT data=inner_sql
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
+NOTE: PROC PRINT data=inner_sql_where
+
+NOTE: PROC PRINT completed: 4 observations printed, 6 variables
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.
+NOTE: PROC SQL 
+
+NOTE: PROC SQL statement used.

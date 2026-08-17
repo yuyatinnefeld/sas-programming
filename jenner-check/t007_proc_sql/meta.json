@@ -1,0 +1,7 @@
+{
+  "bundle": "t007_proc_sql",
+  "source_file": "32_proc_sql.sas",
+  "source_blob_sha": "031428d609c22e037f27a37a18a0115eef94ef13",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Adapted: the three `proc import ... DBMS=xlsx` reads from a SAS-Studio cloud folder replaced with inline DATALINES steps for score_data, score_data_g, and score_data_ng, with a deliberately partial stu_id overlap so the INNER/LEFT/RIGHT/FULL JOIN variants each produce visibly different row sets. Every PROC SQL and PROC PRINT step is unmodified from the source."
+}

@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T22:30:00Z",
+  "_captured_run_id": "r_41e59c2543244658a525e1e27697b65e",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA scoredata0",
+    "NOTE: Wrote scoredata0 (8 rows, 4 columns).",
+    "NOTE: FORMAT $genderf defined (2 ranges).",
+    "NOTE: FORMAT asgroup defined (6 ranges).",
+    "NOTE: Option FMTSEARCH changed to MYFMTS WORK LIBRARY."
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t002_datalines_print",
+  "source_file": "06_datalines.sas",
+  "source_blob_sha": "b80fd1e81ddbcf773e1206c0738f69a788098172",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Unmodified copy: builds stu_math from inline DATALINES (4 students) and runs PROC PRINT. Fully self-contained, no data substitution needed."
+}

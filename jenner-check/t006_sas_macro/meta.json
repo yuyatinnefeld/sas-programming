@@ -1,0 +1,7 @@
+{
+  "bundle": "t006_sas_macro",
+  "source_file": "31_sas_macro.sas",
+  "source_blob_sha": "3aa15b7d4e46b3401f84c23fdb107661200d0db6",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Adapted: %macro print references score_data_nrw, a dataset the source never creates, and %data_info is only ever expanded inside a single-quoted title (never invoked as a macro call) -- so as written neither macro actually runs. Added a small inline DATALINES step to build score_data_nrw and one call to %print so the macro genuinely executes; the `proc import ... DBMS=xlsx` cloud-folder read feeding PROC MEANS is replaced with an inline DATALINES step carrying the same score1 column. Both %macro bodies and all other statements are unmodified."
+}

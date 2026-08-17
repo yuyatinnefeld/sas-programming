@@ -1,0 +1,17 @@
+{
+  "_captured_at": "2026-08-17T22:22:00Z",
+  "_captured_run_id": "r_c7818ac529e048b0ad17393837452000",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA earnings1",
+    "NOTE: Wrote earnings1 (1 rows, 3 columns).",
+    "NOTE: DATA earnings2",
+    "NOTE: Wrote earnings2 (1 rows, 3 columns).",
+    "NOTE: DATA earnings3",
+    "NOTE: Wrote earnings3 (3 rows, 3 columns).",
+    "NOTE: DATA invest"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

@@ -1,0 +1,7 @@
+{
+  "bundle": "t005_data_manipulation",
+  "source_file": "18_data_manipulation.sas",
+  "source_blob_sha": "c26bd98e591fbc3b16c447d5c66eae4d213c6c77",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Adapted: the three `proc import ... DBMS=xlsx` reads from a SAS-Studio cloud folder replaced with inline DATALINES steps carrying the same full_name/phone/score1-score3 columns the rest of the script reads (phone values include a '000' area-code case to exercise the SUBSTR-replace and INDEX branches). Every data step's logic (SCAN, SUBSTR, TRIM, CATX, INDEX, UPCASE/LOWCASE/PROPCASE, TRANWRD, INT, ROUND) is unmodified from the source."
+}

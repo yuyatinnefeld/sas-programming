@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T22:20:00Z",
+  "_captured_run_id": "r_405df3bb348a41baa849447a2d7b00f7",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA stu_math",
+    "NOTE: Processing inline DATALINES (7 lines)",
+    "NOTE: Read 7 rows from DATALINES.",
+    "NOTE: Wrote stu_math (7 rows, 2 columns).",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

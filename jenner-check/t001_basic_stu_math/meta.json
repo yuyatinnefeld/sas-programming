@@ -1,0 +1,7 @@
+{
+  "bundle": "t001_basic_stu_math",
+  "source_file": "01_basic.sas",
+  "source_blob_sha": "77c1e3775b4733490ae5ae69a1809da5df1c6bf4",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Unmodified copy: builds stu_math from inline CARDS datalines (7 students, math scores) and runs PROC MEANS. Fully self-contained, no data substitution needed."
+}

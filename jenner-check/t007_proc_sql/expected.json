@@ -1,0 +1,15 @@
+{
+  "_captured_at": "2026-08-17T22:42:00Z",
+  "_captured_run_id": "r_b615676d318b4e139f20d2866ce72f09",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: Table scoredata0 created.",
+    "NOTE: Table inner_sql created.",
+    "NOTE: Table inner_sql_where created.",
+    "NOTE: PROC PRINT completed: 4 observations printed, 6 variables",
+    "NOTE: PROC PRINT completed: 5 observations printed, 3 variables"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

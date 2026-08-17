@@ -1,0 +1,8 @@
+
+  Obs  stu_name  math_score
+-----  --------  ----------
+    1  John              98
+    2  Tom              100
+    3  Anika             89
+    4  Maik              20
+

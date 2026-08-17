@@ -1,0 +1,7 @@
+{
+  "bundle": "t003_do_loops",
+  "source_file": "20_do_loops.sas",
+  "source_blob_sha": "fbe4e1b8fb5a13224789d098c52d0f88603617e3",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Unmodified copy: compound-interest DATA steps comparing manual accumulation vs DO-loop, DO UNTIL, and DO WHILE forms, printed with PROC PRINT. Fully self-contained, no data substitution needed."
+}

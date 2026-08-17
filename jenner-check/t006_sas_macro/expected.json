@@ -1,0 +1,16 @@
+{
+  "_captured_at": "2026-08-17T22:40:00Z",
+  "_captured_run_id": "r_1b2f24be45ee46d5ace20a08bb539f09",
+  "status": "ok",
+  "exit_code": 0,
+  "log_contains": [
+    "NOTE: DATA score_data_nrw",
+    "NOTE: Wrote score_data_nrw (4 rows, 2 columns).",
+    "NOTE: PROC PRINT completed: 4 observations printed, 2 variables",
+    "NOTE: DATA score_data",
+    "NOTE: Wrote score_data (5 rows, 2 columns).",
+    "NOTE: PROC MEANS"
+  ],
+  "log_does_not_contain": ["ERROR:", "[JENNER-ERROR"],
+  "diagnostics": {"parse_warnings": [], "runtime_warnings": []}
+}

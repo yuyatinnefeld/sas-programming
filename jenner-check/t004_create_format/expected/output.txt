@@ -1,0 +1,64 @@
+                                           Permanent format for Average Score
+
+  Obs  score1  score2  score3  gender  TotalScore  AverageScore
+    1      90      85      78  m              253         84.33
+    2      72       .      88  f              160         80.00
+    3      95      91      97  m              283         94.33
+    4      60      65       .  f              125         62.50
+    5      88      90      92  m              270         90.00
+    6      55      58      62  f              175         58.33
+    7     100      99      98  m              297         99.00
+    8      40      45      50  f              135         45.00
+
+                                           Temporary format for Averagescore
+
+  Obs  score1  score2  score3  gender  TotalScore  AverageScore
+    1      90      85      78  m              253          84.3
+    2      72       .      88  f              160          80.0
+    3      95      91      97  m              283          94.3
+    4      60      65       .  f              125          62.5
+    5      88      90      92  m              270          90.0
+    6      55      58      62  f              175          58.3
+    7     100      99      98  m              297          99.0
+    8      40      45      50  f              135          45.0
+
+                                       results printed with user-defined formats
+
+  Obs  score1  score2  score3  gender  TotalScore  AverageScore
+    1      90      85      78  Male           253             B
+    2      72       .      88  Female         160             B
+    3      95      91      97  Male           283             A
+    4      60      65       .  Female         125             D
+    5      88      90      92  Male           270             A
+    6      55      58      62  Female         175             F
+    7     100      99      98  Male           297             A
+    8      40      45      50  Female         135             F
+
+The FORMAT Procedure
+Format Name: ASGROUP
+    Start            End    Label
+        0             60    F
+       60             70    D
+       70             80    C
+       80             90    B
+       90           HIGH    A
+    OTHER          OTHER    Missing
+
+Format Name: $GENDERF
+    Start            End    Label
+        m              m    Male
+        f              f    Female
+                                       results printed with user-defined formats
+
+
+  Obs  score1  score2  score3  gender  TotalScore  AverageScore
+-----  ------  ------  ------  ------  ----------  ------------
+    1      90      85      78  Male           253             B
+    2      72       .      88  Female         160             B
+    3      95      91      97  Male           283             A
+    4      60      65       .  Female         125             D
+    5      88      90      92  Male           270             A
+    6      55      58      62  Female         175             F
+    7     100      99      98  Male           297             A
+    8      40      45      50  Female         135             F
+

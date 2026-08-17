@@ -1,0 +1,51 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA scoredata0
+
+NOTE: Processing inline DATALINES (8 lines)
+
+NOTE: Read 8 rows from DATALINES.
+NOTE: Wrote scoredata0 (8 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata1
+
+
+NOTE: Read 8 rows from scoredata0.
+NOTE: Wrote scoredata1 (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata2
+
+
+NOTE: Read 8 rows from scoredata1.
+NOTE: Wrote scoredata2 (8 rows, 6 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scoredata2
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: PROC PRINT data=scoredata2
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: PROC FORMAT library=WORK
+
+NOTE: FORMAT $genderf defined (2 ranges).
+NOTE: FORMAT asgroup defined (6 ranges).
+NOTE: PROC PRINT data=scoredata2
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables
+NOTE: Library MYFMTS assigned path=..
+NOTE: PROC FORMAT library=MYFMTS
+
+NOTE: FORMAT $genderf defined (2 ranges).
+NOTE: FORMAT asgroup defined (6 ranges).
+NOTE: PROC FORMAT library=MYFMTS
+
+NOTE: Library MYFMTS assigned path=..
+NOTE: Option FMTSEARCH changed to MYFMTS WORK LIBRARY.
+NOTE: PROC PRINT data=scoredata1
+
+NOTE: PROC PRINT completed: 8 observations printed, 6 variables

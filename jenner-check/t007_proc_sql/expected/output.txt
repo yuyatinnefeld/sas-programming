@@ -1,0 +1,72 @@
+gender  name     stu_id
+------  -------  ------
+m       Alice         1
+f       Brian         2
+m       Carla         3
+f       Deshawn       4
+stu_id  gender  name
+------  ------  -----
+     1  m       Alice
+     3  m       Carla
+                               students gender information - stu_id = 1l in not included
+
+  Obs  gender     name  stu_id
+    1  m       Alice         1
+    2  f       Brian         2
+    3  m       Carla         3
+    4  f       Deshawn       4
+    5  f       Emeka         5
+
+                                students gender information - stu_id = 5 in not included
+
+  Obs     name  stu_id  score1  score2  score3
+    1  Alice         1      90      85      78
+    2  Brian         2      72      91      88
+    3  Carla         3      95      91      97
+    4  Deshawn       4      60      65      70
+    5  Farid         6      88      90      92
+
+                                                    INNER JOIN + ON
+
+  Obs  stu_id  score1  score2  score3  gender     name
+    1       1      90      85      78  m       Alice
+    2       2      72      91      88  f       Brian
+    3       3      95      91      97  m       Carla
+    4       4      60      65      70  f       Deshawn
+
+                                                       WHERE JOIN
+
+  Obs  stu_id  score1  score2  score3  gender     name
+    1       1      90      85      78  m       Alice
+    2       2      72      91      88  f       Brian
+    3       3      95      91      97  m       Carla
+    4       4      60      65      70  f       Deshawn
+
+                                                       WHERE JOIN
+
+stu_id  stu_id  score1  score2  score3  gender  name
+------  ------  ------  ------  ------  ------  -------
+     1       1      90      85      78  m       Alice
+     2       2      72      91      88  f       Brian
+     3       3      95      91      97  m       Carla
+     4       4      60      65      70  f       Deshawn
+     5                                  f       Emeka
+                                                       WHERE JOIN
+
+stu_id  stu_id  score1  score2  score3  gender  name
+------  ------  ------  ------  ------  ------  -------
+     1       1      90      85      78  m       Alice
+     2       2      72      91      88  f       Brian
+     3       3      95      91      97  m       Carla
+     4       4      60      65      70  f       Deshawn
+             6      88      90      92
+                                                       WHERE JOIN
+
+stu_id  stu_id  score1  score2  score3  gender  name
+------  ------  ------  ------  ------  ------  -------
+     1       1      90      85      78  m       Alice
+     2       2      72      91      88  f       Brian
+     3       3      95      91      97  m       Carla
+     4       4      60      65      70  f       Deshawn
+     5                                  f       Emeka
+             6      88      90      92

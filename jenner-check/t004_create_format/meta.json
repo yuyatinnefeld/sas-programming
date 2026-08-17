@@ -1,0 +1,7 @@
+{
+  "bundle": "t004_create_format",
+  "source_file": "14_create_format.sas",
+  "source_blob_sha": "c46f170d12300e9c5e50243ae3d3c2e53b3af470",
+  "source_commit": "f506e09b76a15f7dabc09fe4d94fded02a938fee",
+  "notes": "Adapted: PROC IMPORT of an xlsx from a SAS-Studio cloud path replaced with inline DATALINES carrying the same score1/score2/score3/gender columns; libname target repointed from a cloud path to the bundle's own working directory; one run; added after `proc format ... fmtlib;` to close that step (see filed regression test for the underlying Jenner parser gap). Everything else (sum/mean, temporary and permanent formats, $genderf/asgroup value ranges) is unmodified."
+}

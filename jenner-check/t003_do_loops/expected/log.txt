@@ -1,0 +1,52 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA earnings1
+
+
+NOTE: Wrote earnings1 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=earnings1
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: DATA earnings2
+
+
+NOTE: Wrote earnings2 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=earnings2
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: DATA earnings3
+
+
+NOTE: Wrote earnings3 (3 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=earnings3
+
+NOTE: PROC PRINT completed: 3 observations printed, 3 variables
+NOTE: DATA invest
+
+
+NOTE: Wrote invest (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA invest
+
+
+NOTE: Wrote invest (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA invest
+
+
+NOTE: Wrote invest (1 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

@@ -1,0 +1,128 @@
+NOTE: Option OBS changed to 100.
+NOTE: DATA scoredata0
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote scoredata0 (4 rows, 1 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata1
+
+
+NOTE: Read 4 rows from scoredata0.
+NOTE: Wrote scoredata1 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scoredata1
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
+NOTE: DATA scoredata00
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote scoredata00 (4 rows, 2 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata01
+
+
+NOTE: Read 4 rows from scoredata00.
+NOTE: Wrote scoredata01 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata2
+
+
+NOTE: Read 4 rows from scoredata01.
+NOTE: Wrote scoredata2 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scoredata2
+
+NOTE: PROC PRINT completed: 4 observations printed, 3 variables
+NOTE: DATA scoredata3
+
+
+NOTE: Read 4 rows from scoredata1.
+NOTE: Wrote scoredata3 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata3
+
+
+NOTE: Read 4 rows from scoredata1.
+NOTE: Wrote scoredata3 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata4
+
+
+NOTE: Read 4 rows from scoredata00.
+NOTE: Wrote scoredata4 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata5
+
+
+NOTE: Read 4 rows from scoredata4.
+NOTE: Wrote scoredata5 (1 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scoredata5
+
+NOTE: PROC PRINT completed: 1 observations printed, 3 variables
+NOTE: DATA scoredata6
+
+
+NOTE: Read 4 rows from scoredata00.
+NOTE: Wrote scoredata6 (4 rows, 5 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: PROC PRINT data=scoredata6
+
+NOTE: PROC PRINT completed: 4 observations printed, 5 variables
+NOTE: DATA scoredata7
+
+
+NOTE: Read 4 rows from scoredata00.
+NOTE: Wrote scoredata7 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata000
+
+NOTE: Processing inline DATALINES (4 lines)
+
+NOTE: Read 4 rows from DATALINES.
+NOTE: Wrote scoredata000 (4 rows, 3 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata8
+
+
+NOTE: Read 4 rows from scoredata000.
+NOTE: Wrote scoredata8 (4 rows, 4 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds
+NOTE: DATA scoredata9
+
+
+NOTE: Read 4 rows from scoredata8.
+NOTE: Wrote scoredata9 (4 rows, 7 columns).
+NOTE: DATA elapsed:
+  wall  0.00 seconds
+  cpu   0.00 seconds

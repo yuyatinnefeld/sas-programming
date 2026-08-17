@@ -1,0 +1,30 @@
+
+  Obs             full_name  last_name  first_name
+-----  --------------------  ---------  ----------
+    1  Doe, John: Smith      Doe        John
+    2  Rivera, Maria: Gomez  Rivera     Maria
+    3  Chen, Wei: Lin        Chen       Wei
+    4  Okafor, Ada: Bello    Okafor     Ada
+
+  Obs             full_name       phone  exchange
+-----  --------------------  ----------  --------
+    1  Doe, John: Smith      4084081234  000
+    2  Rivera, Maria: Gomez  4081235555  408
+    3  Chen, Wei: Lin        4084089999  000
+    4  Okafor, Ada: Bello    9165551212  916
+
+                                            student with phone area ocde 408
+
+  Obs             full_name       phone  index_num
+    1  Rivera, Maria: Gomez  4081235555          1
+
+                                            student with phone area ocde 408
+
+
+  Obs             full_name       phone          full_name_up          full_name_lc          full_name_pc
+-----  --------------------  ----------  --------------------  --------------------  --------------------
+    1  Doe, John: Smith      0004081234  DOE, JOHN: SMITH      doe, john: smith      Doe, John: Smith
+    2  Rivera, Maria: Gomez  4081235555  RIVERA, MARIA: GOMEZ  rivera, maria: gomez  Rivera, Maria: Gomez
+    3  Chen, Wei: Lin        0004089999  CHEN, WEI: LIN        chen, wei: lin        Chen, Wei: Lin
+    4  Okafor, Ada: Bello    9165551212  OKAFOR, ADA: BELLO    okafor, ada: bello    Okafor, Ada: Bello
+
